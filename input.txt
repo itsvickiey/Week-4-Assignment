@@ -1,0 +1,5 @@
+Learning Python is fun and rewarding.
+File handling allows us to read and write data.
+Programming improves problem solving skills.
+Practice makes a developer better every day.
+Automation saves time and reduces errors.
